@@ -1,0 +1,28 @@
+[2026-12-19 16:06:15] FCFS | n=1000 | avgWt=4708.30 | avgTAT=4718.90 | avgRsp=4708.30 | util=100.00% | thr=0.0943 | CS=999 | maxWt=8769
+[2026-12-19 16:06:15] Round Robin (q=4) | n=1000 | avgWt=6331.46 | avgTAT=6342.06 | avgRsp=1733.74 | util=100.00% | thr=0.0943 | CS=3041 | maxWt=9965
+[2026-12-19 16:06:15] SJF (non-preemptive) | n=1000 | avgWt=3183.45 | avgTAT=3194.05 | avgRsp=3183.45 | util=100.00% | thr=0.0943 | CS=999 | maxWt=10381
+[2026-12-19 16:06:15] Priority (aging 5/1) | n=1000 | avgWt=4749.33 | avgTAT=4759.93 | avgRsp=4749.33 | util=100.00% | thr=0.0943 | CS=999 | maxWt=10000
+[2026-12-19 16:06:15] MLFQ (3 levels, boost=20) | n=1000 | avgWt=6335.20 | avgTAT=6345.80 | avgRsp=1727.28 | util=100.00% | thr=0.0943 | CS=3041 | maxWt=9965
+[2026-12-19 16:06:15] COMPARE:FCFS | n=1000 | avgWt=4708.30 | avgTAT=4718.90 | avgRsp=4708.30 | util=100.00% | thr=0.0943 | CS=999 | maxWt=8769
+[2026-12-19 16:06:15] COMPARE:RR (q=4) | n=1000 | avgWt=6331.46 | avgTAT=6342.06 | avgRsp=1733.74 | util=100.00% | thr=0.0943 | CS=3041 | maxWt=9965
+[2026-12-19 16:06:15] COMPARE:SJF | n=1000 | avgWt=3183.45 | avgTAT=3194.05 | avgRsp=3183.45 | util=100.00% | thr=0.0943 | CS=999 | maxWt=10381
+[2026-12-19 16:06:15] COMPARE:Priority(Aging) | n=1000 | avgWt=4749.33 | avgTAT=4759.93 | avgRsp=4749.33 | util=100.00% | thr=0.0943 | CS=999 | maxWt=10000
+[2026-12-19 16:06:15] COMPARE:MLFQ (3 lvls) | n=1000 | avgWt=6335.20 | avgTAT=6345.80 | avgRsp=1727.28 | util=100.00% | thr=0.0943 | CS=3041 | maxWt=9965
+[2026-12-19 16:06:15] StarvationDemo(no-aging) | n=13 | avgWt=7.85 | avgTAT=11.08 | avgRsp=7.85 | util=100.00% | thr=0.3095 | CS=12 | maxWt=36
+[2026-12-19 16:06:15] StarvationDemo(with-aging) | n=13 | avgWt=9.69 | avgTAT=12.92 | avgRsp=9.69 | util=100.00% | thr=0.3095 | CS=12 | maxWt=17
+[2026-12-19 16:06:21] COMPARE:FCFS | n=1000 | avgWt=4708.30 | avgTAT=4718.90 | avgRsp=4708.30 | util=100.00% | thr=0.0943 | CS=999 | maxWt=8769
+[2026-12-19 16:06:21] COMPARE:RR (q=4) | n=1000 | avgWt=6331.46 | avgTAT=6342.06 | avgRsp=1733.74 | util=100.00% | thr=0.0943 | CS=3041 | maxWt=9965
+[2026-12-19 16:06:21] COMPARE:SJF | n=1000 | avgWt=3183.45 | avgTAT=3194.05 | avgRsp=3183.45 | util=100.00% | thr=0.0943 | CS=999 | maxWt=10381
+[2026-12-19 16:06:21] COMPARE:Priority(Aging) | n=1000 | avgWt=4749.33 | avgTAT=4759.93 | avgRsp=4749.33 | util=100.00% | thr=0.0943 | CS=999 | maxWt=10000
+[2026-12-19 16:06:21] COMPARE:MLFQ (3 lvls) | n=1000 | avgWt=6335.20 | avgTAT=6345.80 | avgRsp=1727.28 | util=100.00% | thr=0.0943 | CS=3041 | maxWt=9965
+[2026-12-19 16:19:38] COMPARE:FCFS | n=1000 | avgWt=4708.30 | avgTAT=4718.90 | avgRsp=4708.30 | util=100.00% | thr=0.0943 | CS=999 | maxWt=8769
+[2026-12-19 16:19:38] COMPARE:RR (q=4) | n=1000 | avgWt=6331.46 | avgTAT=6342.06 | avgRsp=1733.74 | util=100.00% | thr=0.0943 | CS=3041 | maxWt=9965
+[2026-12-19 16:19:38] COMPARE:SJF | n=1000 | avgWt=3183.45 | avgTAT=3194.05 | avgRsp=3183.45 | util=100.00% | thr=0.0943 | CS=999 | maxWt=10381
+[2026-12-19 16:19:38] COMPARE:Priority(Aging) | n=1000 | avgWt=4749.33 | avgTAT=4759.93 | avgRsp=4749.33 | util=100.00% | thr=0.0943 | CS=999 | maxWt=10000
+[2026-12-19 16:19:38] COMPARE:MLFQ (3 lvls) | n=1000 | avgWt=6335.20 | avgTAT=6345.80 | avgRsp=1727.28 | util=100.00% | thr=0.0943 | CS=3041 | maxWt=9965
+[2026-12-19 16:19:50] FCFS | n=1000 | avgWt=4708.30 | avgTAT=4718.90 | avgRsp=4708.30 | util=100.00% | thr=0.0943 | CS=999 | maxWt=8769
+[2026-12-19 16:25:36] COMPARE:FCFS | n=1000 | avgWt=4708.30 | avgTAT=4718.90 | avgRsp=4708.30 | util=100.00% | thr=0.0943 | CS=999 | maxWt=8769
+[2026-12-19 16:25:36] COMPARE:RR (q=4) | n=1000 | avgWt=6331.46 | avgTAT=6342.06 | avgRsp=1733.74 | util=100.00% | thr=0.0943 | CS=3041 | maxWt=9965
+[2026-12-19 16:25:36] COMPARE:SJF | n=1000 | avgWt=3183.45 | avgTAT=3194.05 | avgRsp=3183.45 | util=100.00% | thr=0.0943 | CS=999 | maxWt=10381
+[2026-12-19 16:25:36] COMPARE:Priority(Aging) | n=1000 | avgWt=4749.33 | avgTAT=4759.93 | avgRsp=4749.33 | util=100.00% | thr=0.0943 | CS=999 | maxWt=10000
+[2026-12-19 16:25:36] COMPARE:MLFQ (3 lvls) | n=1000 | avgWt=6335.20 | avgTAT=6345.80 | avgRsp=1727.28 | util=100.00% | thr=0.0943 | CS=3041 | maxWt=9965
