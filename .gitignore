@@ -37,6 +37,14 @@
 *.exe
 *.out
 *.app
+scheduler
+generate_dataset
+test_structures
+test_schedulers
+test_partb
+test_*_san
+t_structures
+t_schedulers
 
 # Build directories
 [Bb]uild/

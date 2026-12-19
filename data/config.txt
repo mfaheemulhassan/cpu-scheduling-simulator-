@@ -1,0 +1,11 @@
+# P19 CPU Scheduling Simulator Configuration
+quantum=4
+aging_interval=5
+aging_step=1
+mlfq_levels=3
+mlfq_q0=4
+mlfq_q1=8
+mlfq_q2=0
+mlfq_q3=0
+mlfq_q4=0
+mlfq_boost=20
