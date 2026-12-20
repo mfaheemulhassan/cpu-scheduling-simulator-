@@ -1,3 +1,4 @@
+// Min-heap data structure used for priority-based operations.
 // File: include/MinHeap.h
 // Purpose: Growable binary min-heap storing int indices into a SimProcess array
 // Owner: Maiz Abbas
