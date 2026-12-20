@@ -1,3 +1,4 @@
+// Priority scheduling implementation and process priority management.
 // File: include/PriorityScheduler.h
 // Purpose: Non-preemptive Priority scheduler with configurable aging using MinHeap
 // Owner: Maiz Abbas
