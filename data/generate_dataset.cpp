@@ -2,6 +2,7 @@
 // Purpose: Standalone CLI dataset generator (produces 1,000+ row CSV workloads with seed)
 // Owner: Maiz Abbas
 //
+// Contributed to CPU Scheduling Simulator
 // Compile standalone:
 //   g++ -std=c++17 -Wall -Wextra data/generate_dataset.cpp -o generate_dataset
 // Usage:
