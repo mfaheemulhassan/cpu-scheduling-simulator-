@@ -1,3 +1,4 @@
+// Dataset generation supports reproducible workloads.
 // File: data/generate_dataset.cpp
 // Purpose: Standalone CLI dataset generator (produces 1,000+ row CSV workloads with seed)
 // Owner: Maiz Abbas
